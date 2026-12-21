@@ -1,7 +1,7 @@
 Pillow==13.0.0
 reportlab==5.1.0
 openpyxl==3.1.5
-qrcode==8.2
+qrcode==8.3.1
 pyzbar==0.1.9
 pytesseract==0.3.13
 pyttsx3==2.99
